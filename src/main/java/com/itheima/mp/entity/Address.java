@@ -65,6 +65,9 @@ public class Address implements Serializable {
     @ApiModelProperty(value = "写时间")
     private LocalDateTime writeTime;
 
+    @ApiModelProperty(value = "读时间")
+    private LocalDateTime readTime;
+
 
 
 }
